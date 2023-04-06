@@ -76,5 +76,38 @@
 *  **Excel:** 
 -------
 
+# How to clean code in javascript.
+
+1.  Always use Descriptive `Variable Names`.
+Ex: customers : vender , seller, etc.. 
+2.  Always declare `Variable Properly`.
+3.  Use `const` for Immutable Values.
+4.  Always use "Arrow Function" `() => {code}` and also use `Object Destructuring`.
+5.  Use `Promises` instead of CALLBACK.
+6.  Always use `Error Handling`.
+7.  Always use  "Template Literal" `${}` and also use `===` .
+8.  Use proper `Indentation`, `Linter Use`.
+9.  Always use 🚀 latest Feature 🚀.
+
+# React Developer : This is for you!!
+1.  React Hooks.
+2.  Next.js
+3.  React Redux.
+4.  Formic.
+5.  React Query.
+6.  React Virtualize.
+7.  React Spring.
+8.  React testing library.
+9.  TypeScript.
+10. React native.
+
+# Important Project to hire:
+1.  **Social Media App:** facebook, snapchat etc..
+2.  **E-commerce App:** FlipKar , Amazons, Mitra etc..
+3.  **Booking App:** bookMyShow, redBus etc..
+4.  **Productive App:** Notion, github etc..
+5.  **Massaging App:** Whatsapp, telegram etc.
+6.  **Vide Streaming App:** Youtube, netflix etc..
+
 ***😄Happy Codding🚀...*** 
 
