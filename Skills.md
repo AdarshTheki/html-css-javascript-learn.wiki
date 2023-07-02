@@ -1,113 +1,135 @@
-# Writing a good🦸‍♂️ README
+## Communication Skills:
+Simple stapes to improve your communication skills!. 
+  1. **5-Minutes Video Records**
+     - Speak about any topic unplanned (impromptu)
+     - What you did today. childhood memory, A place you want to travel, favorite Food.
+  2. **Auditory Review🙈**
+     - Turn the sound up
+     - press play
+     - Turn the phone face down
+     - Listen
+     - Track note on vocal foundations
+  3. **Visual Review🙉**
+     - Mute the Audio
+     - Press Play
+     - Look at yourself
+     - Take a note on Visual Image
+  4. **Transcript the video**
+     - Transcript the video
+     - And get a red highlighter
+     - Highlights your filter + non-words
+-----
 
-### Open a README.md. file in a new project.
+## Writing a good🦸‍♂️ README
 
-**Make sure the file always includes the following elements:**
+- **Make sure the file always includes the following elements:**
+  - Titles and internal titles
+  - Introduction - the project's aim
+  - Technologies
+  - Launch
 
--  Titles and internal titles
--  Introduction - the project's aim
--  Technologies
--  Launch
+- **Consider also using additional elements such as:**
+  - Table of contents
+  - Illustrations
+  - Scope of functionalities
+  - Examples of use
+  - Project status
+  - Sources
+  - Other information
 
-**Consider also using additional elements such as:**
-
--  Table of contents
--  Illustrations
--  Scope of functionalities 
--  Examples of use
--  Project status 
--  Sources
--  Other information
-
-> ***That's a lot! There's not so much to say about my project!***
 ---
 
-# How to Learn🧾 Anythings Faster⚡
+## How to Learn🧾 Anythings Faster⚡
 
-*  **Prepare:**
-   *  1.1 - Research
-   *  1.2 - Divide and Conqueror.
-   *  1.3 - Essential.
+- **Prepare:**
+  - 1.1 - Research Docs, Website, Video etc.
+  - 1.2 - Divide and Conqueror.
+  - 1.3 - Essential Topic.
 
-*  **Start:**
-   *  2.1 - Remove all Distraction.
-   *  2.2 - More than 8 Hours.(Procrastination)
-   *  2.3 - Deliberate Practices ( not repeated & Upgrade Difficulty)
+- **Start:**
+  - 2.1 - Remove all Distraction. (Procrastination)
+  - 2.2 - More than 8 Hours.
+  - 2.3 - Deliberate Practices ( not repeated & Upgrade Difficulties)
 
-*  **Push and Finish:**
-*  **Recovery:**
-----
+- **Push and Finish:**
+- **Recovery:**
 
-# Important tools🛠
+---
 
-*  **Notion:**
-   -  **Learn:** Course for Notion Academy.
+## Important Tools & Skills, You must Knows🛠
 
-*  **Documentation:**
-   -  Heading, paragraph, number, list quotation, footNote.
-   -  **HBR** article how to Business Writings.
+- **Notion:**
+  - **Learn:** Course for Notion Academy.
 
-*  **Communication:**
-   -  **Book:** "The Mom Test"
-   -  **Points:** Do, Understanding, Analyses & Deeper Critical Skill.
+- **Documentation:**
+  - Heading, paragraph, number, list quotation, footNote.
+  - To get the **[HBR Article]()** how to Business Writings.
 
-*  **Presentation (PPT):**
-   -  Watching to Youtube Video.
+- **Communication:**
+  - **Book:** "The Mom Test"
+  - **Points:** Do, Understanding, Analyses & Deeper Critical Skill.
 
-*  **Figma:**
-   -  Use this **FigJam**
+- **Presentation (PPT):**
+  - Watching to Youtube Video.
 
-*  **Marketing**
-   -  Read Book: "This is marketing seth godwin". 
+- **Figma:**
+  - Use this **FigJam** for beginners. To create the web page.
 
-*  **Project Management👨‍💼:**
-   -  Important steps:
-      1. Breaking Tasks
-      2. Assigning
-      3. deadline
-      4. Follow Up
-   -  "Google Course" and organize a hacks and hackathon.
+- **Marketing**
+  - Read Book: "This is marketing seth godwin".
 
-*  **Statistics🧠**
-   -  Analysis data understanding with deeper question and number driven question ask.
+- **Project Management👨‍💼:**
+  - Important steps:
+    1. Breaking Tasks
+    2. Assigning
+    3. deadline
+    4. Follow Up
+  - "Google Course" and organize a hacks and **HackaThone**.
 
-*  **Programming🤖 :** 
+- **Statistics🧠**
+  - Analysis data understanding with deeper question and number driven question ask.
 
-*  **Excel:** 
--------
+- **Programming🤖 :**
+  - Any Programming language likes HTML, CSS JAVASCRIPT, REACT JS etc...
 
-# How to clean code in javascript.
+- **Excel:**
+  - To create a excel sheet and present to the visualized the data to the company.
 
-1.  Always use Descriptive `Variable Names`.
-Ex: customers : vender , seller, etc.. 
-2.  Always declare `Variable Properly`.
-3.  Use `const` for Immutable Values.
-4.  Always use "Arrow Function" `() => {code}` and also use `Object Destructuring`.
-5.  Use `Promises` instead of CALLBACK.
-6.  Always use `Error Handling`.
-7.  Always use  "Template Literal" `${}` and also use `===` .
-8.  Use proper `Indentation`, `Linter Use`.
-9.  Always use 🚀 latest Feature 🚀.
+---
 
-# React Developer : This is for you!!
-1.  React Hooks.
-2.  Next.js
-3.  React Redux.
-4.  Formic.
-5.  React Query.
-6.  React Virtualize.
-7.  React Spring.
-8.  React testing library.
-9.  TypeScript.
-10. React native.
+## How to Write Clean Code in JS:
+  -  Always use Descriptive `Variable Names`. Ex: customers : vender , seller, etc..
+  -  Always declare `Variable Properly`.
+  -  Use `const` for Immutable Values.
+  -  Always use "Arrow Function" `() => {code}` and also use `Object Destructuring`.
+  -  Use `Promises` instead of CALLBACK.
+  -  Always use `Error Handling`.
+  -  Always use "Template Literal" `${}` and also use `===` .
+  -  Use proper `Indentation` & `Linter Use`.
+  -  Always use 🚀 Latest Feature 🚀.
 
-# Important Project to hire:
-1.  **Social Media App:** facebook, snapchat etc..
-2.  **E-commerce App:** FlipKar , Amazons, Mitra etc..
-3.  **Booking App:** bookMyShow, redBus etc..
-4.  **Productive App:** Notion, github etc..
-5.  **Massaging App:** Whatsapp, telegram etc.
-6.  **Vide Streaming App:** Youtube, netflix etc..
+---
+## React Developers: This is for you!
+  -  React Hooks.
+  -  Next.js
+  -  React Redux.
+  -  Formic.
+  -  React Query.
+  -  React Virtualize.
+  -  React Spring.
+  -  React testing library.
+  -  TypeScript.
+  -  React native.
+---
 
-***😄Happy Codding🚀...*** 
+## Important Project to hire:
+  -  **Social Media App:** facebook, snapchat etc..
+  -  **E-commerce App:** FlipKar , Amazons, Mantra etc..
+  -  **Booking App:** bookMyShow, redBus etc..
+  -  **Productive App:** Notion, github etc..
+  -  **Massaging App:** Whatsapp, telegram etc.
+  -  **Vide Streaming App:** YouTube, Netflix etc..
 
+---
+
+**😄Happy Codding🚀**
