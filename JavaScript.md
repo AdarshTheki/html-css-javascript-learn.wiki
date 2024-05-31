@@ -1,4 +1,4 @@
-- **JavaScript:**
+0. **JavaScript:**
   - `Define:` JavaScript is a High-level, Interpreter, single thread language.
   - `Character:` scripting & interpreter language, dynamic typing, prototype base object oriented programming.
   - `Usage:` primary used client side, enhanced web page, server side web dev with node.js or mobile app.
