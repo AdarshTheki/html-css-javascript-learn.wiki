@@ -1,8 +1,8 @@
-### JavaScript:
--   `Define:` JavaScript is a High-level, Interpreter, single thread language.
--   `Character:` scripting & interpreter language, dynamic typing, prototype base object oriented programming.
--   `Usage:` primary used client side, enhanced web page, server side web dev with node.js or mobile app.
--   `Difference with JAVA:` Main used standalone application, Mobile app(android), multi-thread, statically typing language.
+- **JavaScript:**
+  - `Define:` JavaScript is a High-level, Interpreter, single thread language.
+  - `Character:` scripting & interpreter language, dynamic typing, prototype base object oriented programming.
+  - `Usage:` primary used client side, enhanced web page, server side web dev with node.js or mobile app.
+  - `Difference with JAVA:` Main used standalone application, Mobile app(android), multi-thread, statically typing language.
 
 
 1. **Difference between `undefined` and `null`**:
